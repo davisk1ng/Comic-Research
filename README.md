@@ -8,7 +8,9 @@ The repository is configured to build and deploy through GitHub Actions. Commit 
 
 GitHub Pages is public. Before publishing, make sure you have permission to share the comic scans and other artwork online. The generated `dist` folder does not need to be committed.
 
-The reader automatically discovers JPG and JPEG files directly inside `Batman No. 215 (1940) (JPG)` and sorts their filenames naturally (1, 2, …, 10). The first scan is the front cover, and no extra front or back cover is added. Rebuild after adding or changing scans.
+The reader automatically discovers JPG and JPEG files directly inside `Batman No. 215 (1940) (JPG)`. A scan named `Cover` is shown first as the front cover; remaining scans are sorted naturally (1, 2, …, 10). No extra back cover is added. Rebuild after adding or changing scans.
+
+Archive links point to files in `Everything`; the build copies this folder into `dist` so those links also work on the published site.
 
 Edit the research copy and archive placeholders in `index.html`. The book's reader logic is in `src/main.js` and the exhibition styling is in `src/style.css`.
 

@@ -2,9 +2,16 @@ import * as THREE from 'three';
 
 // Vite discovers every JPG at build time and emits production-safe asset URLs.
 const scanModules = import.meta.glob('../Batman No. 215 */*.{jpg,jpeg,JPG,JPEG}', { eager: true, query: '?url', import: 'default' });
-const scanEntries = Object.entries(scanModules).filter(([path]) => path.startsWith('../Batman No. 215 (1940) (JPG)/')).sort(([a], [b]) =>
-  a.localeCompare(b, undefined, { numeric: true, sensitivity: 'base' })
-);
+const scanEntries = Object.entries(scanModules)
+  .filter(([path]) => path.startsWith('../Batman No. 215 (1940) (JPG)/'))
+  .sort(([a], [b]) => {
+    const filenameA = a.split('/').pop();
+    const filenameB = b.split('/').pop();
+    const isCoverA = /^cover(?:[._\s-]|$)/i.test(filenameA);
+    const isCoverB = /^cover(?:[._\s-]|$)/i.test(filenameB);
+    if (isCoverA !== isCoverB) return isCoverA ? -1 : 1;
+    return filenameA.localeCompare(filenameB, undefined, { numeric: true, sensitivity: 'base' });
+  });
 const $ = (id) => document.getElementById(id);
 const stage = $('stage');
 const loading = $('loading');

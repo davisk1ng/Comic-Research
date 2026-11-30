@@ -154,15 +154,13 @@ function shapeSheet(sheet, progress, z, corner = 0) {
   }
 }
 
+function layoutSheet(sheet, i) {
+  const turned = i < turnCount;
+  shapeSheet(sheet, turned ? 1 : 0, turned ? i * .004 : (sheets.length - i) * .004);
+}
+
 function layoutSheets() {
-  sheets.forEach((sheet, i) => {
-    if (activeTurn && i === activeTurn.index) {
-      shapeSheet(sheet, activeTurn.progress, .12, activeTurn.corner || 0);
-    } else {
-      const turned = i < turnCount;
-      shapeSheet(sheet, turned ? 1 : 0, turned ? i * .004 : (sheets.length - i) * .004);
-    }
-  });
+  sheets.forEach(layoutSheet);
 }
 
 function updateUI() {
@@ -202,10 +200,11 @@ function animateTurn(target) {
 }
 
 function finishTurn() {
+  const index = activeTurn.index;
   if (activeTurn.target === 1 && activeTurn.direction > 0) turnCount++;
   if (activeTurn.target === 0 && activeTurn.direction < 0) turnCount--;
   activeTurn = null;
-  layoutSheets();
+  layoutSheet(sheets[index], index);
   updateUI();
 }
 

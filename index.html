@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" id="top">
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,12 +10,12 @@
 </head>
 <body>
 	<header class="topbar wrap">
-		<a class="wordmark" href="#top" aria-label="Return to top"><span class="mark">B<span>•</span></span><span>THE BATMAN<br>PROJECT <i> / 215</i></span></a>
-		<nav aria-label="Main navigation"><a href="#reader">01 &nbsp; THE ISSUE</a><a href="#about">02 &nbsp; THE RESEARCH</a><a href="#archive">03 &nbsp; THE ARCHIVE</a></nav>
+		<div class="wordmark"><a class="mark" href="#top" aria-label="Batman Project: return to top">B</a><span class="wordmark-reveal" aria-hidden="true"><span class="wordmark-name">THE BATMAN<br>PROJECT <i> / 215</i></span></span></div>
+		<nav aria-label="Main navigation"><a href="#reader"><strong>01</strong><span>THE<br>ISSUE</span></a><a href="#archive"><strong>02</strong><span>THE<br>ARCHIVE</span></a></nav>
 		<span class="top-index">A GRAPHIC DESIGN<br>RESEARCH PROJECT</span>
 	</header>
 
-	<main id="top">
+	<main>
 		<section class="hero wrap" aria-labelledby="hero-title">
 			<div class="hero-copy">
 				<div class="eyebrow"><span class="red-dot"></span> AN EXPLORATION IN PRINT <span class="eyebrow-line"></span> <span>SEPTEMBER 1969</span></div>
@@ -46,24 +46,26 @@
 			<div class="reader-caption"><span>FIG. 01 — THE DIGITAL READING EXPERIENCE</span><span>USE ARROW KEYS TO TURN PAGES <span class="red-text">↗</span></span></div>
 		</section>
 
-		<section id="about" class="about wrap" aria-labelledby="about-title"><div class="section-heading"><div><span class="section-number">CHAPTER 02 &nbsp; / &nbsp; THE RESEARCH</span><h2 id="about-title">Beyond <em>the panels.</em></h2></div><p>LOOK CLOSER.<br>THERE'S MORE TO THE STORY.</p></div><div class="about-grid"><div class="about-label"><span>THE SUBJECT &nbsp; / &nbsp; 01</span><strong>INK.<br>COLOR.<br>STORY<span>.</span></strong><small>THE ART OF THE<br>PRINTED PAGE ★</small></div><div class="about-copy"><span class="red-rule"></span><h3>A visual investigation<br>of Batman No. 215.</h3><p>This project takes a closer look at the visual language of the issue: its printed color, expressive lettering, composition, and the details that give each page its character.</p><p class="editable-note">A space for your own research, observations, and writing.</p><span class="about-meta">BATMAN NO. 215 &nbsp; / &nbsp; SEPTEMBER 1969</span></div></div></section>
-
-		<section id="archive" class="archive wrap" aria-labelledby="archive-title"><div class="section-heading"><div><span class="section-number">CHAPTER 03 &nbsp; / &nbsp; THE ARCHIVE</span><h2 id="archive-title">The work <em>in progress.</em></h2></div><p>AN EVOLVING COLLECTION<br>OF IDEAS &amp; OUTCOMES.</p></div><div class="archive-intro"><p>A collection of experiments, artifacts, and ideas<br>inspired by the pages of the issue.</p><span>SELECTED WORKS &nbsp; / &nbsp; AN EVOLVING ARCHIVE</span></div>
+		<section id="archive" class="archive wrap" aria-labelledby="archive-title"><div class="section-heading"><div><span class="section-number">CHAPTER 02 &nbsp; / &nbsp; THE ARCHIVE</span><h2 id="archive-title">The work <em>in progress.</em></h2></div><p>AN EVOLVING COLLECTION<br>OF IDEAS &amp; OUTCOMES.</p></div><div class="archive-intro"><p>A collection of experiments, artifacts, and ideas<br>inspired by the pages of the issue.</p><span>SELECTED WORKS &nbsp; / &nbsp; AN EVOLVING ARCHIVE</span></div>
 			<section class="poster-series" id="posters" aria-labelledby="posters-title">
-				<div class="poster-heading"><div><span class="poster-kicker">THE ARCHIVE &nbsp; / &nbsp; 01</span><h3 id="posters-title">Poster series<span>.</span></h3></div><p>FOUR POSTERS &nbsp; / &nbsp; SELECT AN IMAGE TO VIEW FULL SIZE ↗</p></div>
-				<div class="poster-grid">
+				<div class="poster-heading"><div aria-live="polite"><span class="poster-kicker">THE ARCHIVE &nbsp; / &nbsp; <span id="featured-number">01</span></span><h3 id="posters-title"><span id="featured-title">Poster series</span><span>.</span></h3></div><p id="featured-description">FOUR POSTERS &nbsp; / &nbsp; SELECT AN IMAGE TO VIEW FULL SIZE ↗</p></div>
+				<div class="poster-grid" id="poster-gallery">
 					<figure class="poster-item"><a href="./Poster%20Series/Poster%20Series%201.jpg" target="_blank" rel="noopener" aria-label="View poster 01 in full size"><img src="./Poster Series/Poster Series 1.jpg" alt="Poster featuring a repeating Batmobile on a yellow background" width="3300" height="5100" loading="lazy" decoding="async"></a><figcaption><span>POSTER 01</span><span>↗</span></figcaption></figure>
 					<figure class="poster-item"><a href="./Poster%20Series/Poster%202.jpg" target="_blank" rel="noopener" aria-label="View poster 02 in full size"><img src="./Poster Series/Poster 2.jpg" alt="Poster with a close-up comic illustration against a coral background" width="3300" height="5100" loading="lazy" decoding="async"></a><figcaption><span>POSTER 02</span><span>↗</span></figcaption></figure>
 					<figure class="poster-item"><a href="./Poster%20Series/Poster%203.jpg" target="_blank" rel="noopener" aria-label="View poster 03 in full size"><img src="./Poster Series/Poster 3.jpg" alt="Poster featuring Batman and Robin against a turquoise background" width="3300" height="5100" loading="lazy" decoding="async"></a><figcaption><span>POSTER 03</span><span>↗</span></figcaption></figure>
 					<figure class="poster-item"><a href="./Poster%20Series/Poster%204.jpg" target="_blank" rel="noopener" aria-label="View poster 04 in full size"><img src="./Poster Series/Poster 4.jpg" alt="Poster featuring the Batplane against a green background" width="3300" height="5100" loading="lazy" decoding="async"></a><figcaption><span>POSTER 04</span><span>↗</span></figcaption></figure>
 				</div>
+				<div id="featured-project" hidden></div>
 			</section>
+			<p class="archive-select-hint">SELECT A PROJECT TO EXPLORE THE ARCHIVE ↓</p>
 			<div class="archive-grid">
 			
 			<a class="archive-card archive-card-link" href="#posters"><div><span>01</span><span>↗</span></div><h3>Posters</h3><p>VIEW THE SERIES · JPG</p></a><a class="archive-card archive-card-link" href="./Everything/Booklet.pdf" target="_blank" rel="noopener"><div><span>02</span><span>↗</span></div><h3>Booklet</h3><p>VIEW · PDF</p></a><a class="archive-card archive-card-link" href="./Everything/Book.pdf" target="_blank" rel="noopener"><div><span>03</span><span>↗</span></div><h3>Book</h3><p>VIEW · PDF</p></a><a class="archive-card archive-card-link" href="./Everything/Typeface.jpg" target="_blank" rel="noopener"><div><span>04</span><span>↗</span></div><h3>Typography</h3><p>VIEW · JPG</p></a><a class="archive-card archive-card-link" href="./Everything/Glyph%20Set.jpg" target="_blank" rel="noopener"><div><span>05</span><span>↗</span></div><h3>Glyph set</h3><p>VIEW · JPG</p></a><a class="archive-card archive-card-link" href="./Everything/Object.png" target="_blank" rel="noopener"><div><span>06</span><span>↗</span></div><h3>Object</h3><p>VIEW · PNG</p></a><a class="archive-card archive-card-link" href="./Everything/Giant%20Poster.jpg" target="_blank" rel="noopener"><div><span>07</span><span>↗</span></div><h3>Giant poster</h3><p>VIEW · JPG</p></a><a class="archive-card archive-card-link" href="./Everything/Motion%20Poster.mp4" target="_blank" rel="noopener"><div><span>08</span><span>↗</span></div><h3>Motion poster</h3><p>WATCH · MP4</p></a></div></section>
 	</main>
 	<footer class="footer wrap"><div class="footer-title">THE END<span>.</span><small>FOR NOW.</small></div><div><span>A GRAPHIC DESIGN RESEARCH PROJECT</span><span>BATMAN NO. 215 &nbsp; / &nbsp; 1969</span></div><a href="#top">BACK TO TOP ↑</a></footer>
 	<script type="module" src="/src/posters.js"></script>
+	<script type="module" src="/src/archive.js"></script>
+	<script type="module" src="/src/header.js"></script>
 	<script type="module" src="/src/main.js"></script>
 </body>
 </html>

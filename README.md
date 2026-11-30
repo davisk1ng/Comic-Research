@@ -11,7 +11,8 @@ GitHub Pages is public. Before publishing, make sure you have permission to shar
 The reader automatically discovers JPG and JPEG files directly inside `Batman No. 215 (1940) (JPG)`. A scan named `Cover` is shown first as the front cover; remaining scans are sorted naturally (1, 2, …, 10). No extra back cover is added. Rebuild after adding or changing scans.
 
 Archive links point to files in `Everything`; the build copies this folder into `dist` so those links also work on the published site.
+Select a project card to display it in the featured archive panel; the panel also provides a link to open the file in a new tab.
 
-Edit the research copy and archive placeholders in `index.html`. The book's reader logic is in `src/main.js` and the exhibition styling is in `src/style.css`.
+Edit the archive cards in `index.html`. The book's reader logic is in `src/main.js` and the exhibition styling is in `src/style.css`.
 
 Drag a page edge to turn it, or drag the middle to change the view. The arrow keys, buttons, and touchscreen gestures also navigate. Use zoom and reset to adjust the view.

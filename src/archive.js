@@ -32,8 +32,12 @@ cards.forEach((card, index) => {
       preview.src = url;
       if (extension === 'pdf') preview.title = `${title.textContent} PDF preview`;
       else if (extension === 'mp4') {
-        preview.controls = true;
-        preview.preload = 'metadata';
+        preview.autoplay = true;
+        preview.controls = false;
+        preview.loop = true;
+        preview.muted = true;
+        preview.playsInline = true;
+        preview.preload = 'auto';
       } else preview.alt = `${title.textContent} project`;
 
       const open = document.createElement('a');

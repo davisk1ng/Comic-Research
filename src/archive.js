@@ -12,6 +12,7 @@ cards.forEach((card, index) => {
   card.addEventListener('click', (event) => {
     if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
+    if (event.detail > 0) card.blur();
 
     cards.forEach((item) => item.removeAttribute('aria-current'));
     card.setAttribute('aria-current', 'true');

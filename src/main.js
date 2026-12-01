@@ -7,8 +7,8 @@ const scanEntries = Object.entries(scanModules)
   .sort(([a], [b]) => {
     const filenameA = a.split('/').pop();
     const filenameB = b.split('/').pop();
-    const isCoverA = /^cover(?:[._\s-]|$)/i.test(filenameA);
-    const isCoverB = /^cover(?:[._\s-]|$)/i.test(filenameB);
+    const isCoverA = /^(?:cover|0)(?:[._\s-]|$)/i.test(filenameA);
+    const isCoverB = /^(?:cover|0)(?:[._\s-]|$)/i.test(filenameB);
     if (isCoverA !== isCoverB) return isCoverA ? -1 : 1;
     return filenameA.localeCompare(filenameB, undefined, { numeric: true, sensitivity: 'base' });
   });
